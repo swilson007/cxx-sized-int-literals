@@ -53,6 +53,8 @@
 #include <cstdint>
 #include <limits>
 
+#include <type_traits>
+
 #ifndef SCW_FIXEDWIDTH_INT_LITERALS_NAMESPACE
 #define SCW_FIXEDWIDTH_INT_LITERALS_NAMESPACE scw
 #endif
